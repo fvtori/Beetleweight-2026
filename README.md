@@ -1,10 +1,24 @@
-# *(categoria do robô)*
+# *Robô de Combate da Classe Beetleweight*
 
-Este é um template para organização de projetos de robôs *(categoria do robô)*. Use este template como base para organizar seu projeto. Modifique os README para atender aos requisitos.
+Robô desenvolvido para participar da RoboCore Experience 2026 na categoria “Combate” — classe Beetleweight, representando o projeto G.E.A.R..
 
 ## Estrutura do Projeto
 
-Este template fornece uma estrutura organizada para desenvolvimento do robô *(categoria do robô)*, com diretorios específicos para cada aspecto do projeto:
+Este repositório contém o processo de criação e desenvolvimento da equipe beetleweight, composta por sete membros com as seguintes funções:
+
+Cássio — Líder Técnico/Eletrônica
+
+Fernanda — Gestora de Projeto
+
+João Luz — Programação
+
+Felipe — Estruturas Mecânicas
+
+Raysson — Estruturas Mecânicas
+
+Eduardo — Staff
+
+Júlio — Staff
 
 ## Organização dos Diretórios
 ```
@@ -19,9 +33,7 @@ CATEGORIA_DO_ROBÔ_ANO/
 │
 ├── misc/                       # Miscelânea
 │
-├── simu/                       # Simulação (OPCIONAL)
+├── simu/                       # Simulação 
 │
 └── README.md --> ESTE ARQUIVO  # Resumo geral dos diretórios
 ```
-
-Cada pasta contém um README interno com instruções específicas de uso, dependências e explicações específicas.
