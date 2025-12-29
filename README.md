@@ -22,7 +22,7 @@ Júlio — Staff
 
 ## Organização dos Diretórios
 ```
-CATEGORIA_DO_ROBÔ_ANO/
+CATEGORIA_COMBATE_2026/
 ├── code/                       # Implementação da programação
 │
 ├── docs/                       # Documentação do código
